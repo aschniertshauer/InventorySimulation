@@ -1,0 +1,33 @@
+Package: InventorySimulation
+Type: Package
+Title: Spare Parts Demand Classification and Inventory Simulation
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Alexander", "Schniertshauer",
+      email = "aschniertshauer@gmail.com",
+      role = c("aut", "cre")
+    )
+  )
+Description: Tools for analyzing and classifying spare parts demand patterns
+    using the Syntetos-Boylan-Croston (SBC) classification scheme. The package
+    provides functions for aggregating daily demand data to monthly periods,
+    classifying parts based on demand intermittence and variability (smooth,
+    intermittent, erratic, lumpy), and supporting rolling window analysis for
+    dynamic inventory management. Designed to assist with inventory simulation
+    and forecasting method selection for spare parts with vastly different demand patterns.
+License: GPL-3 LICENSE
+Encoding: UTF-8
+LazyData: true
+Depends: 
+    R (>= 3.5)
+Imports:
+    dplyr (>= 1.0.0),
+    data.table (>= 1.14.0),
+    tibble (>= 3.0.0)
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+RoxygenNote: 7.3.3
+Config/testthat/edition: 3
